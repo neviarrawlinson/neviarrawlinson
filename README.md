@@ -1,128 +1,69 @@
-# 👋 Hi, I’m Neviar Rawlinson
+# Hi, I'm Neviar Rawlinson
 
 **IT Governance Manager | GRC Engineer | Risk & Compliance Strategist**
 
-I build governance systems that organizations actually use.
+I build governance systems that organizations actually use. I turn standards such as NIST, ISO 27001, SOC 2 and COBIT into working controls, workflows and reporting. My background is in computer science, with an MBA in IT Management.
 
-From change management to enterprise risk programs and audit readiness, I design frameworks that bring structure, visibility, and control without slowing teams down. My work sits at the intersection of engineering and leadership, translating standards like ISO 27001, SOC 2, NIST, and COBIT into practical workflows, controls, and reporting that drive real decisions.
-
-With a background in Computer Science and an MBA in IT Management, I focus on governance that is scalable, enforceable, and built for real-world environments.
+**Start here:** [try the GRC Workbench demo](https://grc-workbench.onrender.com) · [read my ISACA article](https://www.isaca.org/resources/news-and-trends/industry-news/2026/governance-as-code-applying-software-engineering-principles-to-grc-program-design) · [connect on LinkedIn](https://www.linkedin.com/in/neviarr/)
 
 ---
 
-## 🚀 Featured Projects
+## Featured project: GRC Workbench
 
-### 🔹 [Enterprise Risk Acceptance Model](https://github.com/neviarrawlinson/enterprise-risk-acceptance-model)
-A structured governance model for evaluating, documenting, and approving risk acceptance decisions. Designed to improve executive visibility, consistency, and audit defensibility across enterprise environments.
+[![GRC Workbench overview page showing items that need attention, control health and open risks](https://raw.githubusercontent.com/neviarrawlinson/grc-workbench/main/docs/overview.png)](https://grc-workbench.onrender.com)
 
-### 🔹 [Internal Security Audit Framework](https://github.com/neviarrawlinson/internal-security-audit)
-A practical audit toolkit for assessing security controls, identifying gaps, and strengthening compliance posture. Built to support SOC 2, ISO 27001, and internal audit programs.
+I directed the design of this governance, risk and compliance platform. It keeps controls, evidence, risks, findings, policies and vendors in one connected record.
 
-These projects reflect how governance works in real environments, not just on paper.
+- **Maps** 35 controls to NIST CSF 2.0 and NIST SP 800-53
+- **Tests** multifactor authentication and access reviews against account lists
+- **Tracks** each failure as a finding that can't be closed until the control passes a retest
 
----
+**[Live demo](https://grc-workbench.onrender.com)** · [Five-step walkthrough](https://github.com/neviarrawlinson/grc-workbench/blob/main/docs/walkthrough.md) · [Code](https://github.com/neviarrawlinson/grc-workbench)
 
-## 🌐 GRC Explained (Platform)
-
-### 🔹 [GRC Explained](https://grcexplained.com)
-
-I built **GRC Explained** to help professionals break into Governance, Risk, and Compliance through hands-on experience.
-
-The platform focuses on real-world execution, not just theory:
-
-- Interactive GRC scenarios and simulations  
-- Resume-ready projects and artifacts  
-- Interview preparation and mock scenarios  
-- Structured learning across frameworks (ISO 27001, NIST, SOC 2, HIPAA)  
-
-This is where I translate enterprise governance into practical training.
+*This is a portfolio project and all of its data is made up. The demo can take about a minute to wake up.*
 
 ---
 
-## 🎙 Cyber Risk, Explained (Podcast)
+## More of my work
 
-I host **Cyber Risk, Explained**, where I break down cybersecurity, governance, and risk into practical insights.
-
-🎧 Listen on Spotify:  
-https://open.spotify.com/show/7AIAsUyqZ4JRWI261wpH1e
-
----
-
-## 📰 Newsletter: Governance, Explained
-
-I publish **Governance, Explained**, focused on real-world GRC implementation, governance strategy, and career growth.
-
-🔔 Subscribe:  
-https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7411889194886881280
+| Project | What it shows |
+|---|---|
+| [Governance as Code](https://github.com/neviarrawlinson/governance-as-code) | Policies under version control and automated control tests that produce evidence. Companion to my [ISACA article](https://www.isaca.org/resources/news-and-trends/industry-news/2026/governance-as-code-applying-software-engineering-principles-to-grc-program-design). |
+| [Governance Systems Skills Library](https://github.com/neviarrawlinson/governance-systems-skills-library) | 39 reusable Claude skills for GRC reviews, including change requests, control testing, vendor risk, privacy and AI risk. |
+| [GRC Policy Library](https://github.com/neviarrawlinson/grc-policy-library) | Plain-language templates for information security, access control, acceptable use and incident response policies. |
+| [Enterprise GRC Library](https://github.com/neviarrawlinson/enterprise-grc-library) | Templates, checklists and control mappings for risk, audit and SOC 2 readiness. |
+| [Enterprise Risk Acceptance Model](https://github.com/neviarrawlinson/enterprise-risk-acceptance-model) | A tiered approval model for accepting risk, with expiration dates and executive reporting. |
+| [Internal Security Audit](https://github.com/neviarrawlinson/internal-security-audit) | A simulated internal audit against NIST guidance, from planning to final report. |
 
 ---
 
-## ✍🏽 Writing & Thought Leadership
+## What I focus on
 
-- Hashnode: https://neviarrawlinson.hashnode.dev/  
-- Medium: https://medium.com/@neviarrawlinson  
-- LinkedIn: https://www.linkedin.com/in/neviarr/
-- New Book: The GRC Career Changer's 90-Day Action Plan → 
-https://www.amazon.com/dp/B0H2XWJ72L
-- Free Resource: Plain-Language GRC Glossary → 
-https://neviar.gumroad.com/l/grc-glossary
+- IT governance and control design
+- Enterprise risk management
+- Internal audit and compliance
+- Change management and change advisory board (CAB) governance
+- Cloud and SaaS governance
 
-My content focuses on how governance actually works inside organizations.
+**Education:** MBA, IT Management · B.S. Computer Science
 
----
-
-## 🛒 GRC Resources
-
-| Resource | Platform | Price |
-|---|---|---|
-| [Plain-Language GRC Glossary](https://neviar.gumroad.com/l/grc-glossary) | Gumroad | Free |
-| [GRC Career Roadmap](https://buymeacoffee.com/neviarrawlinson/extras) | Buy Me a Coffee | Free |
-| [GRC Interview Prep Kit](https://neviar.gumroad.com/l/grc-interview-prep-kit) | Gumroad | $12 |
-| [GRC Policy Templates Bundle](https://neviar.gumroad.com/l/grc-policy-templates-bundle) | Gumroad | $19 |
-| [The GRC Career Changer's 90-Day Action Plan](https://www.amazon.com/dp/B0H2XWJ72L) | Amazon | $9.99 |
+**Certifications:** Certified ScrumMaster (CSM) · Certified Scrum Product Owner (CSPO)
 
 ---
 
-## 📬 Stay Connected
+## Teaching and writing
 
-- 📰 Newsletter: [Governance, Explained on LinkedIn](https://www.linkedin.com/in/neviarr/)
-- 📧 Substack: [grcexplained.substack.com](https://grcexplained.substack.com)
-- 🌐 Website: [grcexplained.com](https://grcexplained.com)
-- ☕ Shop: [buymeacoffee.com/neviarrawlinson](https://buymeacoffee.com/neviarrawlinson/extras)
+I founded **[GRC Explained](https://grcexplained.com)**, where people learn governance, risk and compliance through hands-on scenarios, projects and interview practice.
 
-## 🧠 Core Focus Areas
-
-- IT Governance & Control Design  
-- Enterprise Risk Management  
-- Internal Audit & Compliance  
-- Change Management & CAB Governance  
-- SOC 2, ISO 27001, NIST Alignment  
-- Cloud & SaaS Governance  
-- GRC Career Development  
+- **Podcast:** [GRC, Explained on Spotify](https://open.spotify.com/show/7AIAsUyqZ4JRWI261wpH1e)
+- **Newsletters:** [Governance, Explained on LinkedIn](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7411889194886881280) · [Substack](https://grcexplained.substack.com)
+- **Articles:** [Medium](https://medium.com/@neviarrawlinson) · [Hashnode](https://neviarrawlinson.hashnode.dev/)
+- **Book:** [The GRC Career Changer's 90-Day Action Plan](https://www.amazon.com/dp/B0H2XWJ72L)
+- **Free resources:** [Plain-Language GRC Glossary](https://neviar.gumroad.com/l/grc-glossary) · [GRC Career Roadmap](https://buymeacoffee.com/neviarrawlinson/extras)
+- **Toolkits:** [GRC Interview Prep Kit](https://neviar.gumroad.com/l/grc-interview-prep-kit) · [GRC Policy Templates Bundle](https://neviar.gumroad.com/l/grc-policy-templates-bundle)
 
 ---
 
-## 🎓 Background
+Away from work, I'm a coffee enthusiast, anime fan and dog mom.
 
-- MBA, IT Management  
-- B.S. Computer Science  
-- Certified ScrumMaster (CSM)  
-- Certified Scrum Product Owner (CSPO)  
-
----
-
-## 🌟 Beyond Governance
-
-- Coffee enthusiast  
-- Anime fan  
-- Dog mom  
-- Podcast host  
-- Lifelong learner  
-
----
-
-## 📫 Let’s Connect
-
-If you’re building governance programs, improving compliance, or breaking into GRC, feel free to connect.
-
-Explore my work, follow my content, or reach out through the links above.
+**Building a governance program or hiring for one?** [Message me on LinkedIn](https://www.linkedin.com/in/neviarr/).
