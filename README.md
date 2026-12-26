@@ -45,9 +45,9 @@ This is where I translate enterprise governance into practical training.
 
 ---
 
-## 🎙 Cyber Risk, Explained (Podcast)
+## 🎙 GRC, Explained (Podcast)
 
-I host **Cyber Risk, Explained**, where I break down cybersecurity, governance, and risk into practical insights.
+I host **GRC, Explained**, where I break down cybersecurity, governance, and risk into practical insights.
 
 🎧 Listen on Spotify:  
 https://open.spotify.com/show/7AIAsUyqZ4JRWI261wpH1e
@@ -68,6 +68,8 @@ https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=741188919488
 - Hashnode: https://neviarrawlinson.hashnode.dev/  
 - Medium: https://medium.com/@neviarrawlinson  
 - LinkedIn: https://www.linkedin.com/in/neviarr/
+- ISACA Article: Governance as Code → 
+https://www.isaca.org/resources/news-and-trends/industry-news/2026/governance-as-code-applying-software-engineering-principles-to-grc-program-design
 - New Book: The GRC Career Changer's 90-Day Action Plan → 
 https://www.amazon.com/dp/B0H2XWJ72L
 - Free Resource: Plain-Language GRC Glossary → 
