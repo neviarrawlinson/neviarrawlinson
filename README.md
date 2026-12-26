@@ -4,11 +4,27 @@
 
 I build governance systems that organizations actually use. I turn standards such as NIST, ISO 27001, SOC 2 and COBIT into working controls, workflows and reporting. My background is in computer science, with an MBA in IT Management.
 
-**Start here:** [try the GRC Workbench demo](https://grc-workbench.onrender.com) · [read my ISACA article](https://www.isaca.org/resources/news-and-trends/industry-news/2026/governance-as-code-applying-software-engineering-principles-to-grc-program-design) · [connect on LinkedIn](https://www.linkedin.com/in/neviarr/)
+**Start here:** [use the free access review tool](https://grcexplained.com/tools/access-review) · [try the GRC Workbench demo](https://grc-workbench.onrender.com) · [read my ISACA article](https://www.isaca.org/resources/news-and-trends/industry-news/2026/governance-as-code-applying-software-engineering-principles-to-grc-program-design) · [connect on LinkedIn](https://www.linkedin.com/in/neviarr/)
 
 ---
 
-## Featured project: GRC Workbench
+## Featured project: Access Review
+
+[![Access review tool showing accounts to decide on, why each one was flagged, and the Keep, Remove, Reduce and Ask choices](access-review.png)](https://grcexplained.com/tools/access-review)
+
+A free tool that helps GRC analysts check who still has access to a system. I directed its design for [GRC Explained](https://grcexplained.com).
+
+- **Flags** people who left, accounts without multifactor authentication, unused accounts and administrators
+- **Records** a decision and a reason for each account, then creates a signed-off report for the auditor
+- **Checks** a newer user list later, to show which removals never happened
+
+**[Use the tool](https://grcexplained.com/tools/access-review)**. There's no account to create. Files are read in your browser and aren't uploaded.
+
+*The picture shows the built-in example, which is made up.*
+
+---
+
+## GRC Workbench
 
 [![GRC Workbench overview page showing items that need attention, control health and open risks](https://raw.githubusercontent.com/neviarrawlinson/grc-workbench/main/docs/overview.png)](https://grc-workbench.onrender.com)
 
